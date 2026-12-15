@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "kivi_client",
+  "version": "${version}",
+  "name": "KIVI CLIENT",
+  "description": "A customizable client-side interface and cinematic HUD.",
+  "authors": ["KIVI"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.kivi.client.KiviClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
